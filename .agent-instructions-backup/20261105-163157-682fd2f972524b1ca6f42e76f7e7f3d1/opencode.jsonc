@@ -1,0 +1,7 @@
+{
+	"$schema": "https://opencode.ai/config.json",
+	"instructions": [
+		"~/projects/Agent prompts/Nexui.md",
+		"~/projects/Agent prompts/LLM-wiki.md"
+	]
+}

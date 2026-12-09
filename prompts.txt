@@ -1,0 +1,2 @@
+- ~/projects/Agent prompts/Nexui.md
+- ~/projects/Agent prompts/LLM-wiki.md
